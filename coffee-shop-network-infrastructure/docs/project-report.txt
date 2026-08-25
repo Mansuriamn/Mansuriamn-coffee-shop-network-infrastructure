@@ -1,0 +1,63 @@
+# Coffee Shop Network Infrastructure
+
+## Project Description
+
+The Coffee Shop Network Infrastructure project was developed using Cisco Packet Tracer to simulate a small business network environment. The network is designed to provide secure communication between different departments while maintaining scalability and ease of management.
+
+## Objectives
+
+* Design a reliable network topology.
+* Implement VLAN-based segmentation.
+* Configure inter-VLAN communication.
+* Provide Internet connectivity.
+* Improve network security and performance.
+
+## Network Components
+
+* Router
+* Multilayer Switch
+* Staff PC
+* POS PC
+* Staff Printer
+* POS Printer
+* Internet/WAN Cloud
+
+## VLAN Configuration
+
+### VLAN 10 - Staff
+
+Devices:
+
+* Staff PC
+* Staff Printer
+
+### VLAN 20 - POS
+
+Devices:
+
+* POS Terminal
+* POS Printer
+
+## Network Topology
+
+Internet/WAN → Router → Multilayer Switch → VLAN 10 & VLAN 20
+
+## Benefits of VLANs
+
+* Improved Security
+* Reduced Broadcast Traffic
+* Better Network Management
+* Logical Segmentation
+
+## Skills Demonstrated
+
+* Cisco Packet Tracer
+* VLAN Configuration
+* Inter-VLAN Routing
+* Layer 3 Switching
+* IP Addressing
+* Network Design
+
+## Conclusion
+
+This project demonstrates practical networking concepts used in real-world small business environments. The implementation of VLANs and inter-VLAN routing provides a scalable and secure network architecture suitable for coffee shops and similar organizations.
